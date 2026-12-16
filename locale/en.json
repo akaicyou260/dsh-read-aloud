@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "title": "Read aloud",
+    "description": "A read-aloud button on every assistant reply, synthesised with Edge TTS. Free, no API key."
+  },
+  "section": {
+    "title": "Read aloud",
+    "subtitle": "Edge TTS · no API key"
+  },
+  "label": {
+    "play": "Read aloud",
+    "continue": "Continue reading",
+    "pause": "Pause",
+    "resume": "Resume",
+    "progress": "Reading progress",
+    "stop": "Stop",
+    "busy": "Synthesising…",
+    "voice": "Voice",
+    "rate": "Speed",
+    "preview": "Preview",
+    "save": "Save",
+    "saving": "Saving…",
+    "saved": "Saved ✓",
+    "refresh": "Refresh voices",
+    "engine": "Engine",
+    "engineValue": "Microsoft Edge Read Aloud (free)"
+  },
+  "hint": {
+    "engine": "Audio is synthesised online by Microsoft Edge Read Aloud. No account or API key required.",
+    "limit": "Long replies are synthesised in segments so the whole reply is read.",
+    "rate": "1.0 is normal speed; range 0.5–2.0.",
+    "preview": "Hear the current voice with one sample sentence."
+  },
+  "err": {
+    "synth": "Synthesis failed",
+    "play": "Playback failed",
+    "network": "Cannot reach the read-aloud service"
+  },
+  "empty": "This reply has no speakable text"
+}

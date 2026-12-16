@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "title": "语音朗读",
+    "description": "给每条助手回复加一个朗读按钮，用 Edge TTS 把文字念出来，免费、无需 API key。"
+  },
+  "section": {
+    "title": "语音朗读",
+    "subtitle": "Edge TTS · 免 API Key"
+  },
+  "label": {
+    "play": "朗读这条",
+    "continue": "继续朗读",
+    "pause": "暂停",
+    "resume": "继续播放",
+    "progress": "朗读进度",
+    "stop": "停止",
+    "busy": "合成中…",
+    "voice": "音色",
+    "rate": "语速",
+    "preview": "试听",
+    "save": "保存设置",
+    "saving": "保存中…",
+    "saved": "已保存 ✓",
+    "refresh": "刷新音色",
+    "engine": "引擎",
+    "engineValue": "微软 Edge 朗读（免费）"
+  },
+  "hint": {
+    "engine": "音频由微软 Edge 的朗读服务在线合成，不需要任何账号或 API key。",
+    "limit": "长回复会自动分段合成，从头到尾完整朗读。",
+    "rate": "1.0 是正常语速，下限 0.5 上限 2.0。",
+    "preview": "先用一句示例话试听当前音色。"
+  },
+  "err": {
+    "synth": "合成失败",
+    "play": "播放失败",
+    "network": "无法连接朗读服务"
+  },
+  "empty": "这条回复没有可朗读的文字"
+}
