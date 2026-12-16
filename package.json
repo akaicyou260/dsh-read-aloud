@@ -1,0 +1,65 @@
+{
+  "name": "dsh-read-aloud",
+  "version": "0.2.0",
+  "description": "Read DeepSeekRuntime assistant replies aloud with Microsoft Edge TTS: per-reply play buttons, a seekable progress bar, pause/resume and continue-where-you-left-off. Free, no API key.",
+  "license": "MIT",
+  "author": "dsh-read-aloud contributors",
+  "type": "module",
+  "icon": "./icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib/edge-tts.mjs",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node tests/run.cjs"
+  },
+  "dependencies": {
+    "ws": "^8.21.3"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "deepseek-runtime",
+    "tts",
+    "text-to-speech",
+    "read-aloud",
+    "edge-tts",
+    "语音朗读"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/akaicyou260/dsh-read-aloud.git"
+  },
+  "homepage": "https://github.com/akaicyou260/dsh-read-aloud#readme",
+  "bugs": {
+    "url": "https://github.com/akaicyou260/dsh-read-aloud/issues"
+  }
+}
